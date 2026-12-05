@@ -1,0 +1,114 @@
+<div class="documents-page">
+
+  <div class="page-header">
+    <div>
+      <h2>Documents</h2>
+      <p>Manage and track your uploaded documents.</p>
+    </div>
+
+    <button class="upload-button" routerLink="/upload">
+      <i class="pi pi-upload"></i>
+      Upload Document
+    </button>
+  </div>
+
+  <div class="filters">
+    <div class="search-box">
+      <i class="pi pi-search"></i>
+      <input
+        type="text"
+        placeholder="Search documents..."
+      />
+    </div>
+
+    <select>
+      <option value="">All Statuses</option>
+      <option value="verified">Verified</option>
+      <option value="pending">Pending</option>
+      <option value="rejected">Rejected</option>
+    </select>
+
+    <select>
+      <option value="">All Types</option>
+      <option value="identity">Identity</option>
+      <option value="financial">Financial</option>
+      <option value="address">Address</option>
+    </select>
+  </div>
+
+  <section class="documents-card">
+
+    <div class="table-header">
+      <span>Document</span>
+      <span>Type</span>
+      <span>Status</span>
+      <span>Uploaded</span>
+      <span>Action</span>
+    </div>
+
+    <div class="table-row">
+      <span class="document-name">
+        <i class="pi pi-file-pdf"></i>
+        Passport
+      </span>
+
+      <span>Identity</span>
+
+      <span class="status verified">
+        Verified
+      </span>
+
+      <span>Aug 30, 2026</span>
+
+    <button
+    class="action-button"
+    routerLink="/documents/101">
+    <i class="pi pi-eye"></i>
+    </button>
+    </div>
+
+    <div class="table-row">
+      <span class="document-name">
+        <i class="pi pi-file-pdf"></i>
+        Bank Statement
+      </span>
+
+      <span>Financial</span>
+
+      <span class="status pending">
+        Pending
+      </span>
+
+      <span>Aug 29, 2026</span>
+
+      <button
+  class="action-button"
+  routerLink="/documents/101">
+  <i class="pi pi-eye"></i>
+</button>
+    </div>
+
+    <div class="table-row">
+      <span class="document-name">
+        <i class="pi pi-file-pdf"></i>
+        Driver License
+      </span>
+
+      <span>Identity</span>
+
+      <span class="status rejected">
+        Rejected
+      </span>
+
+      <span>Aug 28, 2026</span>
+
+     <button
+  class="action-button"
+  routerLink="/documents/101">
+  <i class="pi pi-eye"></i>
+</button>
+    </div>
+
+  </section>
+
+</div>
